@@ -21,4 +21,5 @@ jobs:
         run: npm install -g newman
 
       - name: Run Postman Collection
-        run: newman run "JSONPlaceholder Practice.postman_collection.json"
+        run: newman run "JSONPlaceholder Practice.postman_collection.json" -e env.json
+
