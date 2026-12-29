@@ -1,8 +1,6 @@
 # jsonplaceholder-practice
 # JSONPlaceholder API Automation Practice
-
-[![Run Postman API Tests](https://github.com)](https://github.com)
-
+[![Run Postman API Tests](https://github.com/vibhavarin/jsonplaceholder-practice/actions/workflows/main.yml/badge.svg)](https://github.com/vibhavarin/jsonplaceholder-practice/actions/workflows/main.yml)
 Automated API test suite built with **Postman** and executed continuously via **Newman** and **GitHub Actions**.
 
 ## What This Project Tests
